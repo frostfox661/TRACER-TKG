@@ -1,6 +1,6 @@
 # TRACER
 
-Benchmark datasets, example prompts and PyTorch checkpoints for temporal knowledge graph extrapolation.
+This repository currently provides benchmark datasets, selected prompt templates for counterfactual generation, and pretrained weights for the main TRACER model. We will make the full source code publicly available once we finish organizing it.
 
 ## Datasets and checkpoints
 
